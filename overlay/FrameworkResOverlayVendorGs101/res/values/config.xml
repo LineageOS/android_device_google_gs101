@@ -525,7 +525,8 @@
     <!-- Pre-scale volume at volume step 3 for Absolute Volume -->
     <fraction name="config_prescaleAbsoluteVolume_index3">100.0%</fraction>
 
-    <!-- Enable Zram writeback feature to allow unused pages in zram be written to flash. -->
+    <!-- Enable Zram writeback feature to allow unused pages in zram be written to flash.
+         This toggle is for the per-page idle page writeback feature. -->
     <bool name="config_zramWriteback">true</bool>
 
     <!-- Whether cbrs is supported on the device or not -->
