@@ -76,10 +76,10 @@
         <item>device_personalization_services/NowPlaying__ambient_music_download_album_art_via_astrea=true</item>
         <!-- <item>device_personalization_services/NowPlaying__ambient_music_enable_lockscreen_engagement_logging=true</item> -->
         <!-- <item>device_personalization_services/NowPlaying__ambient_music_enable_resource_download_logging=true</item> -->
-        <item>device_personalization_services/NowPlaying__ambient_music_enhanced_metadata_shards_manifest=4072:https://storage.googleapis.com/music-iq-db/updatable_db_v4/20260707-000029/manifest.json</item>
+        <item>device_personalization_services/NowPlaying__ambient_music_enhanced_metadata_shards_manifest=4091:https://storage.googleapis.com/music-iq-db/updatable_db_v4/20261222-000054/manifest.json</item>
         <item>device_personalization_services/NowPlaying__ambient_music_get_model_state_cooldown_seconds_cloud_search=9</item>
         <item>device_personalization_services/NowPlaying__ambient_music_glide_cache_clean_up_interval_days=7</item>
-        <item>device_personalization_services/NowPlaying__ambient_music_index_manifest_17_09_02=3173:https://storage.googleapis.com/music-iq-db/updatable_db_v3/20260705-030009/manifest.json</item>
+        <item>device_personalization_services/NowPlaying__ambient_music_index_manifest_17_09_02=3195:https://storage.googleapis.com/music-iq-db/updatable_db_v3/20261220-030055/manifest.json</item>
         <item>device_personalization_services/NowPlaying__ambient_music_matcher_match_threshold_17_09_02=1.0E-6</item>
         <item>device_personalization_services/NowPlaying__ambient_music_on_demand_enabled=true</item>
         <item>device_personalization_services/NowPlaying__ambient_music_on_demand_music_confidence=0.48</item>
