@@ -13,6 +13,9 @@
         <package android:name="com.google.android.gms" />
         <package android:name="com.google.android.euicc" />
         <package android:name="com.google.euiccpixel" />
+        <package android:name="com.google.android.apps.pixel.nowplaying" />
+        <package android:name="com.google.android.googlequicksearchbox" />
+        <package android:name="com.android.vending" />
     </queries>
 
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
