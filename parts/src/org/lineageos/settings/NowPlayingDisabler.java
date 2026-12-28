@@ -44,11 +44,15 @@ class NowPlayingDisabler {
 
     public static void enableOrDisableNowPlaying(Context context) {
         PackageManager pm = context.getPackageManager();
-        boolean disable = shouldDisable(pm);
-        int flag = disable
-            ? PackageManager.COMPONENT_ENABLED_STATE_DISABLED
-            : PackageManager.COMPONENT_ENABLED_STATE_ENABLED;
         try {
+            int state = pm.getApplicationEnabledSetting(NOW_PLAYING_PACKAGE);
+            if (state == PackageManager.COMPONENT_ENABLED_STATE_DISABLED_USER) {
+                Log.d(TAG, "package " + NOW_PLAYING_PACKAGE + " is disabled by the user");
+                return;
+            }
+            int flag = shouldDisable(pm)
+                ? PackageManager.COMPONENT_ENABLED_STATE_DISABLED
+                : PackageManager.COMPONENT_ENABLED_STATE_ENABLED;
             pm.setApplicationEnabledSetting(NOW_PLAYING_PACKAGE, flag, 0);
         } catch (IllegalArgumentException e) {
             Log.d(TAG, "package " + NOW_PLAYING_PACKAGE + " is not present");
